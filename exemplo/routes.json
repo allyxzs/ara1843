@@ -1,0 +1,40 @@
+{
+  "routes": [
+    {
+      "name": "Aurora Express",
+      "depart_h": 21.5,
+      "duration_h": 9.5,
+      "stops": 2,
+      "pitch_cm": 102,
+      "recline_deg": 145,
+      "price": 189
+    },
+    {
+      "name": "Via Láctea",
+      "depart_h": 22.25,
+      "duration_h": 11,
+      "stops": 4,
+      "pitch_cm": 88,
+      "recline_deg": 125,
+      "price": 129
+    },
+    {
+      "name": "Coruja Sul",
+      "depart_h": 20.75,
+      "duration_h": 8,
+      "stops": 1,
+      "pitch_cm": 96,
+      "recline_deg": 138,
+      "price": 215
+    },
+    {
+      "name": "Madrugada Bus",
+      "depart_h": 23,
+      "duration_h": 7.5,
+      "stops": 3,
+      "pitch_cm": 80,
+      "recline_deg": 115,
+      "price": 99
+    }
+  ]
+}
