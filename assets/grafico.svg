@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="254" viewBox="0 0 760 254"><rect width="760" height="254" fill="#070b14"/><text x="24" y="34" fill="#818cf8" font-size="20" font-weight="bold">Comfort score (demo)</text>
+<text x="24" y="78" fill="#dbeafe" font-size="15">Aurora Express</text><rect x="230" y="56" width="460.0" height="34" rx="9" fill="#818cf8"/><text x="698.0" y="78" fill="#e8eef7" font-size="15">75.43</text>
+<text x="24" y="124" fill="#dbeafe" font-size="15">Via Láctea</text><rect x="230" y="102" width="237.8" height="34" rx="9" fill="#818cf8"/><text x="475.8" y="124" fill="#e8eef7" font-size="15">39.00</text>
+<text x="24" y="170" fill="#dbeafe" font-size="15">Coruja Sul</text><rect x="230" y="148" width="392.9" height="34" rx="9" fill="#818cf8"/><text x="630.9" y="170" fill="#e8eef7" font-size="15">64.43</text>
+<text x="24" y="216" fill="#dbeafe" font-size="15">Madrugada Bus</text><rect x="230" y="194" width="142.0" height="34" rx="9" fill="#818cf8"/><text x="380.0" y="216" fill="#e8eef7" font-size="15">23.29</text>
+</svg>
